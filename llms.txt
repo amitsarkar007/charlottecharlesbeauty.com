@@ -1,0 +1,21 @@
+# Charlotte Charles Beauty
+
+> Welcome to the website of Charlotte Charles Beauty in Dunstable, UK
+
+## Pages
+
+- [Charlotte Charles Beauty](https://charlottecharlesbeauty.com/): Welcome to the website of Charlotte Charles Beauty in Dunstable, UK
+- [Contact Us](https://charlottecharlesbeauty.com/contact)
+- [Eyes](https://charlottecharlesbeauty.com/eyes)
+- [Facial](https://charlottecharlesbeauty.com/facial)
+- [Gallery](https://charlottecharlesbeauty.com/gallery)
+- [Massage](https://charlottecharlesbeauty.com/massage)
+- [Nail](https://charlottecharlesbeauty.com/nail)
+- [Waxing](https://charlottecharlesbeauty.com/waxing)
+
+## Machine-readable
+
+- [Sitemap](https://charlottecharlesbeauty.com/sitemap.txt)
+- [Robots.txt](https://charlottecharlesbeauty.com/robots.txt)
+- [Markdown for agents](https://charlottecharlesbeauty.com/): Send `Accept: text/markdown` on any page URL listed in the sitemap to get a plain Markdown version of that page instead of HTML. Static copies also live under `/md/` (for example https://charlottecharlesbeauty.com/md/index.md).
+- [LLMs.txt (this file)](https://charlottecharlesbeauty.com/llms.txt)
